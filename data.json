@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:01:32.805Z",
+  "generatedAt": "2026-12-04T05:05:31.202Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -548,23 +548,6 @@
       "steamUrl": "https://store.steampowered.com/app/1545560/"
     },
     {
-      "appid": "1222700",
-      "name": "A Way Out",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1222700/capsule_184x69.jpg",
-      "discountPct": 80,
-      "currentPrice": "¥32",
-      "rating": 87,
-      "metacritic": 78,
-      "status": "打破历史低价",
-      "histLow": "¥32",
-      "histLowDate": "2026-11-20",
-      "releaseDate": "2020-06-18",
-      "currentPriceNum": 32,
-      "histLowNum": 32,
-      "steamUrl": "https://store.steampowered.com/app/1222700/"
-    },
-    {
       "appid": "1046030",
       "name": "ISLANDERS",
       "cnName": "",
@@ -648,23 +631,6 @@
       "currentPriceNum": 27,
       "histLowNum": 27,
       "steamUrl": "https://store.steampowered.com/app/453090/"
-    },
-    {
-      "appid": "699130",
-      "name": "World War Z",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/699130/bc262c3fd0b77d064cae97471f4218a8f1f34495/capsule_184x69.jpg",
-      "discountPct": 75,
-      "currentPrice": "¥32",
-      "rating": 82,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥32",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2021-09-21",
-      "currentPriceNum": 32,
-      "histLowNum": 32,
-      "steamUrl": "https://store.steampowered.com/app/699130/"
     },
     {
       "appid": "1244460",
@@ -820,6 +786,23 @@
       "steamUrl": "https://store.steampowered.com/app/2807960/"
     },
     {
+      "appid": "979110",
+      "name": "Space Haven",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/979110/54abf3d574c310a2e73cd89734fb4cbd3b6a21ff/capsule_184x69.jpg",
+      "discountPct": 66,
+      "currentPrice": "¥28",
+      "rating": 85,
+      "metacritic": 85,
+      "status": "打破历史低价",
+      "histLow": "¥28",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2026-05-13",
+      "currentPriceNum": 28,
+      "histLowNum": 28,
+      "steamUrl": "https://store.steampowered.com/app/979110/"
+    },
+    {
       "appid": "1291340",
       "name": "Townscaper",
       "cnName": "",
@@ -835,6 +818,23 @@
       "currentPriceNum": 10,
       "histLowNum": 10,
       "steamUrl": "https://store.steampowered.com/app/1291340/"
+    },
+    {
+      "appid": "2683150",
+      "name": "Ale &amp; Tale Tavern",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2683150/capsule_184x69.jpg",
+      "discountPct": 65,
+      "currentPrice": "¥17",
+      "rating": 88,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥17",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2024-09-05",
+      "currentPriceNum": 17,
+      "histLowNum": 17,
+      "steamUrl": "https://store.steampowered.com/app/2683150/"
     },
     {
       "appid": "1385380",
@@ -1126,21 +1126,21 @@
       "steamUrl": "https://store.steampowered.com/app/2163330/"
     },
     {
-      "appid": "3654560",
-      "name": "Plants vs. Zombies™: Replanted",
+      "appid": "1190970",
+      "name": "House Flipper 2",
       "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/3654560/e0c2fb45f1a787153aafed3b948a57395d94fe09/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1190970/acbf0f91bf304751429b34a1e8232157a961a449/capsule_184x69.jpg",
       "discountPct": 45,
-      "currentPrice": "¥54",
-      "rating": 67,
-      "metacritic": null,
+      "currentPrice": "¥75",
+      "rating": 87,
+      "metacritic": 79,
       "status": "打破历史低价",
-      "histLow": "¥54",
-      "histLowDate": "2026-11-20",
-      "releaseDate": "2025-10-23",
-      "currentPriceNum": 54,
-      "histLowNum": 54,
-      "steamUrl": "https://store.steampowered.com/app/3654560/"
+      "histLow": "¥75",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2023-12-14",
+      "currentPriceNum": 75,
+      "histLowNum": 75,
+      "steamUrl": "https://store.steampowered.com/app/1190970/"
     },
     {
       "appid": "3370870",
@@ -1158,23 +1158,6 @@
       "currentPriceNum": 20,
       "histLowNum": 20,
       "steamUrl": "https://store.steampowered.com/app/3370870/"
-    },
-    {
-      "appid": "3213850",
-      "name": "gogh: Focus with Your Avatar",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3213850/capsule_184x69.jpg",
-      "discountPct": 40,
-      "currentPrice": "¥27",
-      "rating": 91,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥27",
-      "histLowDate": "2026-11-20",
-      "releaseDate": "2025-04-30",
-      "currentPriceNum": 27,
-      "histLowNum": 27,
-      "steamUrl": "https://store.steampowered.com/app/3213850/"
     },
     {
       "appid": "4069520",
@@ -1279,6 +1262,23 @@
       "steamUrl": "https://store.steampowered.com/app/2417610/"
     },
     {
+      "appid": "1643320",
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_184x69.jpg",
+      "discountPct": 40,
+      "currentPrice": "¥161",
+      "rating": 81,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥161",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2024-11-20",
+      "currentPriceNum": 161,
+      "histLowNum": 161,
+      "steamUrl": "https://store.steampowered.com/app/1643320/"
+    },
+    {
       "appid": "2057760",
       "name": "Esoteric Ebb",
       "cnName": "",
@@ -1328,6 +1328,23 @@
       "currentPriceNum": 45,
       "histLowNum": 45,
       "steamUrl": "https://store.steampowered.com/app/799600/"
+    },
+    {
+      "appid": "3556750",
+      "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/3556750/c05bc617fc1714f914761bb9e4260e97e5954ef6/capsule_184x69.jpg",
+      "discountPct": 35,
+      "currentPrice": "¥67",
+      "rating": 86,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥67",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2025-08-14",
+      "currentPriceNum": 67,
+      "histLowNum": 67,
+      "steamUrl": "https://store.steampowered.com/app/3556750/"
     },
     {
       "appid": "2015270",
@@ -1532,23 +1549,6 @@
       "currentPriceNum": 55,
       "histLowNum": 55,
       "steamUrl": "https://store.steampowered.com/app/3020510/"
-    },
-    {
-      "appid": "2075800",
-      "name": "STAR WARS Zero Company™",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2075800/56484e8832119b4b37b3fa3a6a5ec23209cd835c/capsule_184x69.jpg",
-      "discountPct": 20,
-      "currentPrice": "¥159",
-      "rating": 83,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥159",
-      "histLowDate": "2026-11-20",
-      "releaseDate": "2026-08-27",
-      "currentPriceNum": 159,
-      "histLowNum": 159,
-      "steamUrl": "https://store.steampowered.com/app/2075800/"
     },
     {
       "appid": "4078430",
