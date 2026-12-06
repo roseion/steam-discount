@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-05T06:24:00.243Z",
+  "generatedAt": "2026-12-06T08:30:51.191Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
-    {
-      "appid": "597180",
-      "name": "Old World",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/597180/capsule_184x69.jpg",
-      "discountPct": 91,
-      "currentPrice": "¥14",
-      "rating": 82,
-      "metacritic": 80,
-      "status": "打破历史低价",
-      "histLow": "¥14",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2022-05-18",
-      "currentPriceNum": 14,
-      "histLowNum": 14,
-      "steamUrl": "https://store.steampowered.com/app/597180/"
-    },
     {
       "appid": "893680",
       "name": "Project Warlock",
@@ -140,23 +123,6 @@
       "steamUrl": "https://store.steampowered.com/app/571310/"
     },
     {
-      "appid": "1213700",
-      "name": "Spirit of the North",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1213700/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥7",
-      "rating": 84,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥7",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2020-05-07",
-      "currentPriceNum": 7,
-      "histLowNum": 7,
-      "steamUrl": "https://store.steampowered.com/app/1213700/"
-    },
-    {
       "appid": "641990",
       "name": "The Escapists 2",
       "cnName": "",
@@ -189,23 +155,6 @@
       "currentPriceNum": 9,
       "histLowNum": 9,
       "steamUrl": "https://store.steampowered.com/app/319910/"
-    },
-    {
-      "appid": "897450",
-      "name": "The Survivalists",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/897450/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥10",
-      "rating": 76,
-      "metacritic": 69,
-      "status": "打破历史低价",
-      "histLow": "¥10",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2020-10-09",
-      "currentPriceNum": 10,
-      "histLowNum": 10,
-      "steamUrl": "https://store.steampowered.com/app/897450/"
     },
     {
       "appid": "690640",
@@ -310,6 +259,23 @@
       "steamUrl": "https://store.steampowered.com/app/1796220/"
     },
     {
+      "appid": "742300",
+      "name": "Mega Man 11",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/742300/capsule_184x69.jpg",
+      "discountPct": 85,
+      "currentPrice": "¥23",
+      "rating": 89,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥23",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2018-10-02",
+      "currentPriceNum": 23,
+      "histLowNum": 23,
+      "steamUrl": "https://store.steampowered.com/app/742300/"
+    },
+    {
       "appid": "1971870",
       "name": "Mortal Kombat 1",
       "cnName": "",
@@ -342,23 +308,6 @@
       "currentPriceNum": 13,
       "histLowNum": 13,
       "steamUrl": "https://store.steampowered.com/app/2073250/"
-    },
-    {
-      "appid": "1336490",
-      "name": "Against the Storm",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1336490/capsule_184x69.jpg",
-      "discountPct": 80,
-      "currentPrice": "¥20",
-      "rating": 94,
-      "metacritic": 91,
-      "status": "打破历史低价",
-      "histLow": "¥20",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2023-12-08",
-      "currentPriceNum": 20,
-      "histLowNum": 20,
-      "steamUrl": "https://store.steampowered.com/app/1336490/"
     },
     {
       "appid": "1164940",
@@ -444,6 +393,23 @@
       "currentPriceNum": 19,
       "histLowNum": 19,
       "steamUrl": "https://store.steampowered.com/app/1207650/"
+    },
+    {
+      "appid": "1321440",
+      "name": "Cassette Beasts",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1321440/capsule_184x69.jpg",
+      "discountPct": 75,
+      "currentPrice": "¥19",
+      "rating": 94,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥19",
+      "histLowDate": "2026-12-06",
+      "releaseDate": "2023-04-26",
+      "currentPriceNum": 19,
+      "histLowNum": 19,
+      "steamUrl": "https://store.steampowered.com/app/1321440/"
     },
     {
       "appid": "1432050",
@@ -622,7 +588,7 @@
       "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_184x69.jpg",
       "discountPct": 72,
       "currentPrice": "¥84",
-      "rating": 80,
+      "rating": 79,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥84",
@@ -650,21 +616,21 @@
       "steamUrl": "https://store.steampowered.com/app/2124490/"
     },
     {
-      "appid": "1578650",
-      "name": "Citizen Sleeper",
+      "appid": "1969080",
+      "name": "A Building Full of Cats",
       "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1578650/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1969080/capsule_184x69.jpg",
       "discountPct": 70,
-      "currentPrice": "¥21",
-      "rating": 92,
-      "metacritic": 82,
+      "currentPrice": "¥5",
+      "rating": 98,
+      "metacritic": null,
       "status": "打破历史低价",
-      "histLow": "¥21",
-      "histLowDate": "2026-11-23",
-      "releaseDate": "2022-05-05",
-      "currentPriceNum": 21,
-      "histLowNum": 21,
-      "steamUrl": "https://store.steampowered.com/app/1578650/"
+      "histLow": "¥5",
+      "histLowDate": "2026-12-03",
+      "releaseDate": "2022-07-07",
+      "currentPriceNum": 5,
+      "histLowNum": 5,
+      "steamUrl": "https://store.steampowered.com/app/1969080/"
     },
     {
       "appid": "2688950",
@@ -701,23 +667,6 @@
       "steamUrl": "https://store.steampowered.com/app/979110/"
     },
     {
-      "appid": "1291340",
-      "name": "Townscaper",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1291340/capsule_184x69.jpg",
-      "discountPct": 65,
-      "currentPrice": "¥10",
-      "rating": 95,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥10",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2021-08-26",
-      "currentPriceNum": 10,
-      "histLowNum": 10,
-      "steamUrl": "https://store.steampowered.com/app/1291340/"
-    },
-    {
       "appid": "2683150",
       "name": "Ale &amp; Tale Tavern",
       "cnName": "",
@@ -752,6 +701,23 @@
       "steamUrl": "https://store.steampowered.com/app/1385380/"
     },
     {
+      "appid": "1434480",
+      "name": "Maitetsu:Last Run!!",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1434480/capsule_184x69.jpg",
+      "discountPct": 62,
+      "currentPrice": "¥45",
+      "rating": 97,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥45",
+      "histLowDate": "2026-11-28",
+      "releaseDate": "2020-10-30",
+      "currentPriceNum": 45,
+      "histLowNum": 45,
+      "steamUrl": "https://store.steampowered.com/app/1434480/"
+    },
+    {
       "appid": "1708850",
       "name": "Drug Dealer Simulator 2",
       "cnName": "",
@@ -769,21 +735,21 @@
       "steamUrl": "https://store.steampowered.com/app/1708850/"
     },
     {
-      "appid": "2071280",
-      "name": "Ravenswatch",
+      "appid": "1750770",
+      "name": "Starcom: Unknown Space",
       "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2071280/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1750770/74547d192b518425d2357e1d18ab6f72272a5e4a/capsule_184x69.jpg",
       "discountPct": 60,
-      "currentPrice": "¥38",
-      "rating": 79,
-      "metacritic": 84,
+      "currentPrice": "¥37",
+      "rating": 92,
+      "metacritic": null,
       "status": "打破历史低价",
-      "histLow": "¥38",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2024-09-26",
-      "currentPriceNum": 38,
-      "histLowNum": 38,
-      "steamUrl": "https://store.steampowered.com/app/2071280/"
+      "histLow": "¥37",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2024-09-02",
+      "currentPriceNum": 37,
+      "histLowNum": 37,
+      "steamUrl": "https://store.steampowered.com/app/1750770/"
     },
     {
       "appid": "1430190",
@@ -852,6 +818,23 @@
       "currentPriceNum": 41,
       "histLowNum": 41,
       "steamUrl": "https://store.steampowered.com/app/1434950/"
+    },
+    {
+      "appid": "3244220",
+      "name": "A Game About Digging A Hole™",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3244220/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥10",
+      "rating": 88,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥10",
+      "histLowDate": "2026-12-05",
+      "releaseDate": "2025-02-07",
+      "currentPriceNum": 10,
+      "histLowNum": 10,
+      "steamUrl": "https://store.steampowered.com/app/3244220/"
     },
     {
       "appid": "2637990",
@@ -988,23 +971,6 @@
       "currentPriceNum": 24,
       "histLowNum": 24,
       "steamUrl": "https://store.steampowered.com/app/3405340/"
-    },
-    {
-      "appid": "2163330",
-      "name": "Yet Another Zombie Survivors",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2163330/capsule_184x69.jpg",
-      "discountPct": 45,
-      "currentPrice": "¥32",
-      "rating": 91,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥32",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2026-08-20",
-      "currentPriceNum": 32,
-      "histLowNum": 32,
-      "steamUrl": "https://store.steampowered.com/app/2163330/"
     },
     {
       "appid": "1657630",
@@ -1160,23 +1126,6 @@
       "steamUrl": "https://store.steampowered.com/app/1296610/"
     },
     {
-      "appid": "2749950",
-      "name": "Esports Manager 2026",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2749950/1e05116d9031560ec431c68aa354957f2c601ed5/capsule_184x69.jpg",
-      "discountPct": 40,
-      "currentPrice": "¥41",
-      "rating": 77,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥41",
-      "histLowDate": "2026-11-22",
-      "releaseDate": "2026-07-06",
-      "currentPriceNum": 41,
-      "histLowNum": 41,
-      "steamUrl": "https://store.steampowered.com/app/2749950/"
-    },
-    {
       "appid": "2427410",
       "name": "S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
       "cnName": "",
@@ -1294,6 +1243,23 @@
       "currentPriceNum": 26,
       "histLowNum": 26,
       "steamUrl": "https://store.steampowered.com/app/3808690/"
+    },
+    {
+      "appid": "4064510",
+      "name": "MOLE",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4064510/capsule_184x69.jpg",
+      "discountPct": 35,
+      "currentPrice": "¥32",
+      "rating": 97,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥32",
+      "histLowDate": "2026-12-06",
+      "releaseDate": "2026-06-15",
+      "currentPriceNum": 32,
+      "histLowNum": 32,
+      "steamUrl": "https://store.steampowered.com/app/4064510/"
     },
     {
       "appid": "3643170",
@@ -1466,6 +1432,23 @@
       "steamUrl": "https://store.steampowered.com/app/3562120/"
     },
     {
+      "appid": "2418520",
+      "name": "Farm Together 2",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2418520/bf1c6e251aa3099cc089d098e42b8e19f97544ac/capsule_184x69.jpg",
+      "discountPct": 25,
+      "currentPrice": "¥71",
+      "rating": 93,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥71",
+      "histLowDate": "2026-11-28",
+      "releaseDate": "2025-05-30",
+      "currentPriceNum": 71,
+      "histLowNum": 71,
+      "steamUrl": "https://store.steampowered.com/app/2418520/"
+    },
+    {
       "appid": "2054970",
       "name": "Dragon&#39;s Dogma 2",
       "cnName": "",
@@ -1600,6 +1583,23 @@
       "currentPriceNum": 160,
       "histLowNum": 160,
       "steamUrl": "https://store.steampowered.com/app/3219030/"
+    },
+    {
+      "appid": "1636440",
+      "name": "SILENT HILL: Townfall",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1636440/f0dfc016ffde1f3001a60e106bc0c2063fefd695/capsule_184x69.jpg",
+      "discountPct": 20,
+      "currentPrice": "¥175",
+      "rating": 69,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥175",
+      "histLowDate": "2026-11-26",
+      "releaseDate": "2026-09-23",
+      "currentPriceNum": 175,
+      "histLowNum": 175,
+      "steamUrl": "https://store.steampowered.com/app/1636440/"
     },
     {
       "appid": "4078430",
