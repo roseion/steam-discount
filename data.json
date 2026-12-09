@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:09:42.441Z",
+  "generatedAt": "2026-12-09T07:26:19.049Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -19,6 +19,23 @@
       "currentPriceNum": 4,
       "histLowNum": 4,
       "steamUrl": "https://store.steampowered.com/app/893680/"
+    },
+    {
+      "appid": "1082430",
+      "name": "Before Your Eyes",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1082430/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥5",
+      "rating": 97,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥5",
+      "histLowDate": "2026-12-08",
+      "releaseDate": "2021-04-08",
+      "currentPriceNum": 5,
+      "histLowNum": 5,
+      "steamUrl": "https://store.steampowered.com/app/1082430/"
     },
     {
       "appid": "35700",
@@ -208,23 +225,6 @@
       "steamUrl": "https://store.steampowered.com/app/365960/"
     },
     {
-      "appid": "323320",
-      "name": "Grow Home",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/323320/capsule_184x69.jpg",
-      "discountPct": 85,
-      "currentPrice": "¥6",
-      "rating": 93,
-      "metacritic": 75,
-      "status": "打破历史低价",
-      "histLow": "¥6",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2015-02-04",
-      "currentPriceNum": 6,
-      "histLowNum": 6,
-      "steamUrl": "https://store.steampowered.com/app/323320/"
-    },
-    {
       "appid": "742300",
       "name": "Mega Man 11",
       "cnName": "",
@@ -327,21 +327,38 @@
       "steamUrl": "https://store.steampowered.com/app/1164940/"
     },
     {
-      "appid": "1207650",
-      "name": "Suzerain",
+      "appid": "2825530",
+      "name": "Beholder: Conductor",
       "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1207650/capsule_184x69.jpg",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2825530/capsule_184x69.jpg",
       "discountPct": 75,
-      "currentPrice": "¥19",
+      "currentPrice": "¥14",
       "rating": 91,
-      "metacritic": 81,
+      "metacritic": null,
       "status": "打破历史低价",
-      "histLow": "¥19",
-      "histLowDate": "2026-12-01",
-      "releaseDate": "2020-12-04",
-      "currentPriceNum": 19,
-      "histLowNum": 19,
-      "steamUrl": "https://store.steampowered.com/app/1207650/"
+      "histLow": "¥14",
+      "histLowDate": "2026-12-09",
+      "releaseDate": "2025-04-23",
+      "currentPriceNum": 14,
+      "histLowNum": 14,
+      "steamUrl": "https://store.steampowered.com/app/2825530/"
+    },
+    {
+      "appid": "1574580",
+      "name": "Strange Horticulture",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1574580/capsule_184x69.jpg",
+      "discountPct": 75,
+      "currentPrice": "¥16",
+      "rating": 94,
+      "metacritic": 83,
+      "status": "打破历史低价",
+      "histLow": "¥16",
+      "histLowDate": "2026-12-08",
+      "releaseDate": "2022-01-21",
+      "currentPriceNum": 16,
+      "histLowNum": 16,
+      "steamUrl": "https://store.steampowered.com/app/1574580/"
     },
     {
       "appid": "1321440",
@@ -531,6 +548,23 @@
       "steamUrl": "https://store.steampowered.com/app/1243830/"
     },
     {
+      "appid": "2186680",
+      "name": "Warhammer 40,000: Rogue Trader",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_184x69.jpg",
+      "discountPct": 75,
+      "currentPrice": "¥47",
+      "rating": 87,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥47",
+      "histLowDate": "2026-12-09",
+      "releaseDate": "2023-12-07",
+      "currentPriceNum": 47,
+      "histLowNum": 47,
+      "steamUrl": "https://store.steampowered.com/app/2186680/"
+    },
+    {
       "appid": "1113120",
       "name": "IXION",
       "cnName": "",
@@ -718,23 +752,6 @@
       "steamUrl": "https://store.steampowered.com/app/648410/"
     },
     {
-      "appid": "335620",
-      "name": "Star Traders: Frontiers",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/335620/capsule_184x69.jpg",
-      "discountPct": 64,
-      "currentPrice": "¥21",
-      "rating": 82,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥21",
-      "histLowDate": "2026-11-27",
-      "releaseDate": "2018-07-31",
-      "currentPriceNum": 21,
-      "histLowNum": 21,
-      "steamUrl": "https://store.steampowered.com/app/335620/"
-    },
-    {
       "appid": "1708850",
       "name": "Drug Dealer Simulator 2",
       "cnName": "",
@@ -837,6 +854,23 @@
       "steamUrl": "https://store.steampowered.com/app/2668510/"
     },
     {
+      "appid": "967050",
+      "name": "Pacify",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/967050/3970442a6058b9bba86a1a665df828bb8ab9ccfb/capsule_184x69.jpg",
+      "discountPct": 59,
+      "currentPrice": "¥10",
+      "rating": 86,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥10",
+      "histLowDate": "2026-12-08",
+      "releaseDate": "2019-02-22",
+      "currentPriceNum": 10,
+      "histLowNum": 10,
+      "steamUrl": "https://store.steampowered.com/app/967050/"
+    },
+    {
       "appid": "2963880",
       "name": "Murky Divers",
       "cnName": "",
@@ -852,23 +886,6 @@
       "currentPriceNum": 17,
       "histLowNum": 17,
       "steamUrl": "https://store.steampowered.com/app/2963880/"
-    },
-    {
-      "appid": "2904000",
-      "name": "The Spell Brigade",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2904000/capsule_184x69.jpg",
-      "discountPct": 55,
-      "currentPrice": "¥23",
-      "rating": 82,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥23",
-      "histLowDate": "2026-12-01",
-      "releaseDate": "2026-04-29",
-      "currentPriceNum": 23,
-      "histLowNum": 23,
-      "steamUrl": "https://store.steampowered.com/app/2904000/"
     },
     {
       "appid": "1434950",
@@ -905,23 +922,6 @@
       "steamUrl": "https://store.steampowered.com/app/3244220/"
     },
     {
-      "appid": "2379910",
-      "name": "Dystopika",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2379910/capsule_184x69.jpg",
-      "discountPct": 50,
-      "currentPrice": "¥15",
-      "rating": 95,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥15",
-      "histLowDate": "2026-12-05",
-      "releaseDate": "2024-06-21",
-      "currentPriceNum": 15,
-      "histLowNum": 15,
-      "steamUrl": "https://store.steampowered.com/app/2379910/"
-    },
-    {
       "appid": "3645890",
       "name": "GONE Fishing",
       "cnName": "",
@@ -954,6 +954,40 @@
       "currentPriceNum": 21,
       "histLowNum": 21,
       "steamUrl": "https://store.steampowered.com/app/2637990/"
+    },
+    {
+      "appid": "1677310",
+      "name": "In Stars And Time",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1677310/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥38",
+      "rating": 96,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥38",
+      "histLowDate": "2026-12-09",
+      "releaseDate": "2023-11-20",
+      "currentPriceNum": 38,
+      "histLowNum": 38,
+      "steamUrl": "https://store.steampowered.com/app/1677310/"
+    },
+    {
+      "appid": "3065800",
+      "name": "Marathon",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3065800/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥84",
+      "rating": 82,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥84",
+      "histLowDate": "2026-12-09",
+      "releaseDate": "2026-03-05",
+      "currentPriceNum": 84,
+      "histLowNum": 84,
+      "steamUrl": "https://store.steampowered.com/app/3065800/"
     },
     {
       "appid": "2958130",
@@ -1177,23 +1211,6 @@
       "steamUrl": "https://store.steampowered.com/app/292000/"
     },
     {
-      "appid": "2001120",
-      "name": "Split Fiction",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_184x69.jpg",
-      "discountPct": 40,
-      "currentPrice": "¥119",
-      "rating": 97,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥119",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2025-03-06",
-      "currentPriceNum": 119,
-      "histLowNum": 119,
-      "steamUrl": "https://store.steampowered.com/app/2001120/"
-    },
-    {
       "appid": "2417610",
       "name": "METAL GEAR SOLID Δ: SNAKE EATER",
       "cnName": "",
@@ -1262,23 +1279,6 @@
       "steamUrl": "https://store.steampowered.com/app/4731620/"
     },
     {
-      "appid": "3525970",
-      "name": "Horripilant",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/3525970/e82831e316f57878e0edd22f8731da17f8091f64/capsule_184x69.jpg",
-      "discountPct": 35,
-      "currentPrice": "¥22",
-      "rating": 92,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥22",
-      "histLowDate": "2026-12-05",
-      "releaseDate": "2026-02-20",
-      "currentPriceNum": 22,
-      "histLowNum": 22,
-      "steamUrl": "https://store.steampowered.com/app/3525970/"
-    },
-    {
       "appid": "3808690",
       "name": "Pathogenic",
       "cnName": "",
@@ -1313,23 +1313,6 @@
       "steamUrl": "https://store.steampowered.com/app/4064510/"
     },
     {
-      "appid": "2617700",
-      "name": "Tinkerlands",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2617700/7a3e7a960905758f83b8cb1dbeee232349e1fa02/capsule_184x69.jpg",
-      "discountPct": 35,
-      "currentPrice": "¥34",
-      "rating": 85,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥34",
-      "histLowDate": "2026-11-27",
-      "releaseDate": "2025-05-23",
-      "currentPriceNum": 34,
-      "histLowNum": 34,
-      "steamUrl": "https://store.steampowered.com/app/2617700/"
-    },
-    {
       "appid": "3643170",
       "name": "Roadside Research",
       "cnName": "",
@@ -1347,23 +1330,6 @@
       "steamUrl": "https://store.steampowered.com/app/3643170/"
     },
     {
-      "appid": "799600",
-      "name": "Cosmoteer: Starship Architect &amp; Commander",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/799600/4693f4d550ca32bd4c96478dcb5f29603ade08ac/capsule_184x69.jpg",
-      "discountPct": 35,
-      "currentPrice": "¥45",
-      "rating": 94,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥45",
-      "histLowDate": "2026-11-25",
-      "releaseDate": "2022-10-24",
-      "currentPriceNum": 45,
-      "histLowNum": 45,
-      "steamUrl": "https://store.steampowered.com/app/799600/"
-    },
-    {
       "appid": "3556750",
       "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
       "cnName": "",
@@ -1379,6 +1345,23 @@
       "currentPriceNum": 67,
       "histLowNum": 67,
       "steamUrl": "https://store.steampowered.com/app/3556750/"
+    },
+    {
+      "appid": "1588550",
+      "name": "Cairn",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1588550/capsule_184x69.jpg",
+      "discountPct": 34,
+      "currentPrice": "¥72",
+      "rating": 94,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥72",
+      "histLowDate": "2026-12-08",
+      "releaseDate": "2026-01-29",
+      "currentPriceNum": 72,
+      "histLowNum": 72,
+      "steamUrl": "https://store.steampowered.com/app/1588550/"
     },
     {
       "appid": "3357650",
@@ -1415,23 +1398,6 @@
       "steamUrl": "https://store.steampowered.com/app/686060/"
     },
     {
-      "appid": "3105440",
-      "name": "Heroes of Might and Magic: Olden Era",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3105440/capsule_184x69.jpg",
-      "discountPct": 26,
-      "currentPrice": "¥111",
-      "rating": 87,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥111",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2026-04-30",
-      "currentPriceNum": 111,
-      "histLowNum": 111,
-      "steamUrl": "https://store.steampowered.com/app/3105440/"
-    },
-    {
       "appid": "3562120",
       "name": "Magical Princess",
       "cnName": "",
@@ -1447,6 +1413,23 @@
       "currentPriceNum": 36,
       "histLowNum": 36,
       "steamUrl": "https://store.steampowered.com/app/3562120/"
+    },
+    {
+      "appid": "1030300",
+      "name": "Hollow Knight: Silksong",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_184x69.jpg",
+      "discountPct": 25,
+      "currentPrice": "¥57",
+      "rating": 89,
+      "metacritic": 90,
+      "status": "打破历史低价",
+      "histLow": "¥57",
+      "histLowDate": "2026-12-08",
+      "releaseDate": "2025-09-04",
+      "currentPriceNum": 57,
+      "histLowNum": 57,
+      "steamUrl": "https://store.steampowered.com/app/1030300/"
     },
     {
       "appid": "2054970",
@@ -1619,23 +1602,6 @@
       "steamUrl": "https://store.steampowered.com/app/4078430/"
     },
     {
-      "appid": "3751260",
-      "name": "The Blood of Dawnwalker",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/capsule_184x69.jpg",
-      "discountPct": 20,
-      "currentPrice": "¥239",
-      "rating": 87,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥239",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2026-09-02",
-      "currentPriceNum": 239,
-      "histLowNum": 239,
-      "steamUrl": "https://store.steampowered.com/app/3751260/"
-    },
-    {
       "appid": "2638890",
       "name": "Onimusha: Way of the Sword",
       "cnName": "",
@@ -1655,21 +1621,21 @@
   ],
   "tie": [
     {
-      "appid": "1174180",
-      "name": "Red Dead Redemption 2",
+      "appid": "2050650",
+      "name": "Resident Evil 4",
       "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1174180/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2050650/capsule_184x69.jpg",
       "discountPct": 75,
-      "currentPrice": "¥70",
-      "rating": 92,
-      "metacritic": 93,
+      "currentPrice": "¥50",
+      "rating": 97,
+      "metacritic": 91,
       "status": "持平历史低价",
       "histLow": null,
       "histLowDate": "2026-10-02",
-      "releaseDate": "2019-12-05",
-      "currentPriceNum": 70,
+      "releaseDate": "2023-03-23",
+      "currentPriceNum": 50,
       "histLowNum": null,
-      "steamUrl": "https://store.steampowered.com/app/1174180/"
+      "steamUrl": "https://store.steampowered.com/app/2050650/"
     },
     {
       "appid": "1091500",
@@ -1704,6 +1670,40 @@
       "currentPriceNum": 75,
       "histLowNum": null,
       "steamUrl": "https://store.steampowered.com/app/3240220/"
+    },
+    {
+      "appid": "1623730",
+      "name": "Palworld",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/capsule_184x69.jpg",
+      "discountPct": 30,
+      "currentPrice": "¥76",
+      "rating": 94,
+      "metacritic": null,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-10-02",
+      "releaseDate": "2026-07-09",
+      "currentPriceNum": 76,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/1623730/"
+    },
+    {
+      "appid": "2246340",
+      "name": "Monster Hunter Wilds",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_184x69.jpg",
+      "discountPct": 25,
+      "currentPrice": "¥149",
+      "rating": 53,
+      "metacritic": null,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-10-02",
+      "releaseDate": "2025-02-27",
+      "currentPriceNum": 149,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/2246340/"
     }
   ]
 }
