@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:06:09.227Z",
+  "generatedAt": "2026-12-13T07:28:49.108Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -70,23 +70,6 @@
       "currentPriceNum": 7,
       "histLowNum": 7,
       "steamUrl": "https://store.steampowered.com/app/409720/"
-    },
-    {
-      "appid": "35720",
-      "name": "Trine 2: Complete Story",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/35720/a9e6f349dfbef3d413f72caaf8f228f0449ed8c3/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥7",
-      "rating": 95,
-      "metacritic": 84,
-      "status": "打破历史低价",
-      "histLow": "¥7",
-      "histLowDate": "2026-11-29",
-      "releaseDate": "2013-06-06",
-      "currentPriceNum": 7,
-      "histLowNum": 7,
-      "steamUrl": "https://store.steampowered.com/app/35720/"
     },
     {
       "appid": "8850",
@@ -172,23 +155,6 @@
       "currentPriceNum": 11,
       "histLowNum": 11,
       "steamUrl": "https://store.steampowered.com/app/2478970/"
-    },
-    {
-      "appid": "690640",
-      "name": "Trine 4: The Nightmare Prince",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥12",
-      "rating": 88,
-      "metacritic": 81,
-      "status": "打破历史低价",
-      "histLow": "¥12",
-      "histLowDate": "2026-11-29",
-      "releaseDate": "2019-10-08",
-      "currentPriceNum": 12,
-      "histLowNum": 12,
-      "steamUrl": "https://store.steampowered.com/app/690640/"
     },
     {
       "appid": "534380",
@@ -429,6 +395,23 @@
       "steamUrl": "https://store.steampowered.com/app/1061090/"
     },
     {
+      "appid": "1483870",
+      "name": "Draw &amp; Guess",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1483870/149cf0a6a03a6754c5178828e203c8ea32c3e240/capsule_184x69.jpg",
+      "discountPct": 75,
+      "currentPrice": "¥7",
+      "rating": 83,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥7",
+      "histLowDate": "2026-12-13",
+      "releaseDate": "2021-03-12",
+      "currentPriceNum": 7,
+      "histLowNum": 7,
+      "steamUrl": "https://store.steampowered.com/app/1483870/"
+    },
+    {
       "appid": "1574580",
       "name": "Strange Horticulture",
       "cnName": "",
@@ -512,23 +495,6 @@
       "currentPriceNum": 23,
       "histLowNum": 23,
       "steamUrl": "https://store.steampowered.com/app/1382070/"
-    },
-    {
-      "appid": "454120",
-      "name": "Starbase",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/454120/19e7b95d3705cd8cfc77587894a91bfe01d155aa/capsule_184x69.jpg",
-      "discountPct": 75,
-      "currentPrice": "¥25",
-      "rating": 55,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥25",
-      "histLowDate": "2026-11-30",
-      "releaseDate": "2021-07-29",
-      "currentPriceNum": 25,
-      "histLowNum": 25,
-      "steamUrl": "https://store.steampowered.com/app/454120/"
     },
     {
       "appid": "493520",
@@ -690,7 +656,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2688950/capsule_184x69.jpg",
       "discountPct": 70,
       "currentPrice": "¥51",
-      "rating": 74,
+      "rating": 75,
       "metacritic": 76,
       "status": "打破历史低价",
       "histLow": "¥51",
@@ -869,6 +835,23 @@
       "currentPriceNum": 10,
       "histLowNum": 10,
       "steamUrl": "https://store.steampowered.com/app/3244220/"
+    },
+    {
+      "appid": "1615290",
+      "name": "Ravenous Devils",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1615290/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥11",
+      "rating": 92,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥11",
+      "histLowDate": "2026-12-13",
+      "releaseDate": "2022-04-29",
+      "currentPriceNum": 11,
+      "histLowNum": 11,
+      "steamUrl": "https://store.steampowered.com/app/1615290/"
     },
     {
       "appid": "2637990",
@@ -1073,6 +1056,23 @@
       "currentPriceNum": 75,
       "histLowNum": 75,
       "steamUrl": "https://store.steampowered.com/app/1190970/"
+    },
+    {
+      "appid": "2852190",
+      "name": "Monster Hunter Stories 3: Twisted Reflection",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2852190/capsule_184x69.jpg",
+      "discountPct": 45,
+      "currentPrice": "¥164",
+      "rating": 78,
+      "metacritic": 87,
+      "status": "打破历史低价",
+      "histLow": "¥164",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2026-03-12",
+      "currentPriceNum": 164,
+      "histLowNum": 164,
+      "steamUrl": "https://store.steampowered.com/app/2852190/"
     },
     {
       "appid": "3764200",
@@ -1452,7 +1452,7 @@
       "appid": "1030300",
       "name": "Hollow Knight: Silksong",
       "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_184x69.jpg",
       "discountPct": 25,
       "currentPrice": "¥57",
       "rating": 89,
@@ -1574,7 +1574,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1867240/capsule_184x69.jpg",
       "discountPct": 20,
       "currentPrice": "¥120",
-      "rating": 72,
+      "rating": 71,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥120",
