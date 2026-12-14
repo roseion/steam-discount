@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:28:49.108Z",
+  "generatedAt": "2026-12-14T10:49:30.886Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -19,23 +19,6 @@
       "currentPriceNum": 5,
       "histLowNum": 5,
       "steamUrl": "https://store.steampowered.com/app/1082430/"
-    },
-    {
-      "appid": "35700",
-      "name": "Trine Enchanted Edition",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/35700/4cb94e513771203a95d7bcb6b62456e845bb3fd7/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥5",
-      "rating": 95,
-      "metacritic": 80,
-      "status": "打破历史低价",
-      "histLow": "¥5",
-      "histLowDate": "2026-11-29",
-      "releaseDate": "2009-07-02",
-      "currentPriceNum": 5,
-      "histLowNum": 5,
-      "steamUrl": "https://store.steampowered.com/app/35700/"
     },
     {
       "appid": "1608230",
@@ -106,23 +89,6 @@
       "steamUrl": "https://store.steampowered.com/app/761620/"
     },
     {
-      "appid": "319910",
-      "name": "Trine 3: The Artifacts of Power",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/319910/d7a9a4e44e7d4c295197e68d0f30fdeabebb1018/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥9",
-      "rating": 63,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥9",
-      "histLowDate": "2026-11-29",
-      "releaseDate": "2015-08-20",
-      "currentPriceNum": 9,
-      "histLowNum": 9,
-      "steamUrl": "https://store.steampowered.com/app/319910/"
-    },
-    {
       "appid": "361420",
       "name": "ASTRONEER",
       "cnName": "",
@@ -155,6 +121,23 @@
       "currentPriceNum": 11,
       "histLowNum": 11,
       "steamUrl": "https://store.steampowered.com/app/2478970/"
+    },
+    {
+      "appid": "1372280",
+      "name": "MELTY BLOOD: TYPE LUMINA",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1372280/90b97096069131a7891b9855efd1d0bf144c72b2/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥14",
+      "rating": 88,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥14",
+      "histLowDate": "2026-12-14",
+      "releaseDate": "2021-09-29",
+      "currentPriceNum": 14,
+      "histLowNum": 14,
+      "steamUrl": "https://store.steampowered.com/app/1372280/"
     },
     {
       "appid": "534380",
@@ -359,6 +342,23 @@
       "currentPriceNum": 18,
       "histLowNum": 18,
       "steamUrl": "https://store.steampowered.com/app/814370/"
+    },
+    {
+      "appid": "1408610",
+      "name": "Call of the Wild: The Angler™",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1408610/capsule_184x69.jpg",
+      "discountPct": 80,
+      "currentPrice": "¥18",
+      "rating": 64,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥18",
+      "histLowDate": "2026-12-07",
+      "releaseDate": "2022-08-31",
+      "currentPriceNum": 18,
+      "histLowNum": 18,
+      "steamUrl": "https://store.steampowered.com/app/1408610/"
     },
     {
       "appid": "597820",
@@ -801,6 +801,23 @@
       "currentPriceNum": 10,
       "histLowNum": 10,
       "steamUrl": "https://store.steampowered.com/app/967050/"
+    },
+    {
+      "appid": "2362060",
+      "name": "CODE VEIN II",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2362060/capsule_184x69.jpg",
+      "discountPct": 58,
+      "currentPrice": "¥113",
+      "rating": 69,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥113",
+      "histLowDate": "2026-12-11",
+      "releaseDate": "2026-01-29",
+      "currentPriceNum": 113,
+      "histLowNum": 113,
+      "steamUrl": "https://store.steampowered.com/app/2362060/"
     },
     {
       "appid": "3008130",
@@ -1381,6 +1398,23 @@
       "steamUrl": "https://store.steampowered.com/app/686060/"
     },
     {
+      "appid": "1203190",
+      "name": "Wreckfest 2",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203190/capsule_184x69.jpg",
+      "discountPct": 30,
+      "currentPrice": "¥90",
+      "rating": 73,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥90",
+      "histLowDate": "2026-12-11",
+      "releaseDate": "2025-03-20",
+      "currentPriceNum": 90,
+      "histLowNum": 90,
+      "steamUrl": "https://store.steampowered.com/app/1203190/"
+    },
+    {
       "appid": "2129530",
       "name": "REANIMAL",
       "cnName": "",
@@ -1432,23 +1466,6 @@
       "steamUrl": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "appid": "3562120",
-      "name": "Magical Princess",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3562120/capsule_184x69.jpg",
-      "discountPct": 25,
-      "currentPrice": "¥36",
-      "rating": 96,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥36",
-      "histLowDate": "2026-11-30",
-      "releaseDate": "2026-04-27",
-      "currentPriceNum": 36,
-      "histLowNum": 36,
-      "steamUrl": "https://store.steampowered.com/app/3562120/"
-    },
-    {
       "appid": "1030300",
       "name": "Hollow Knight: Silksong",
       "cnName": "",
@@ -1498,23 +1515,6 @@
       "currentPriceNum": 149,
       "histLowNum": 149,
       "steamUrl": "https://store.steampowered.com/app/2054970/"
-    },
-    {
-      "appid": "4954910",
-      "name": "Scam With Your Friends",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/4954910/fdc89c6c4b782fa4cf0e73269a6d235d491fffae/capsule_184x69.jpg",
-      "discountPct": 20,
-      "currentPrice": "¥34",
-      "rating": 79,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥34",
-      "histLowDate": "2026-11-29",
-      "releaseDate": "2026-10-15",
-      "currentPriceNum": 34,
-      "histLowNum": 34,
-      "steamUrl": "https://store.steampowered.com/app/4954910/"
     },
     {
       "appid": "3020510",
