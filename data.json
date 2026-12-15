@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:49:30.886Z",
+  "generatedAt": "2026-12-15T07:17:21.765Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -121,6 +121,23 @@
       "currentPriceNum": 11,
       "histLowNum": 11,
       "steamUrl": "https://store.steampowered.com/app/2478970/"
+    },
+    {
+      "appid": "1149460",
+      "name": "ICARUS",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1149460/a28c2bdd92b1f282815ad66a7beb41b175ae244c/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥14",
+      "rating": 75,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥14",
+      "histLowDate": "2026-12-15",
+      "releaseDate": "2021-12-03",
+      "currentPriceNum": 14,
+      "histLowNum": 14,
+      "steamUrl": "https://store.steampowered.com/app/1149460/"
     },
     {
       "appid": "1372280",
@@ -514,21 +531,21 @@
       "steamUrl": "https://store.steampowered.com/app/493520/"
     },
     {
-      "appid": "1069660",
-      "name": "Ultimate Admiral: Dreadnoughts",
+      "appid": "2591280",
+      "name": "F1® Manager 2024",
       "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1069660/capsule_184x69.jpg",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2591280/capsule_184x69.jpg",
       "discountPct": 75,
-      "currentPrice": "¥32",
-      "rating": 62,
-      "metacritic": null,
+      "currentPrice": "¥34",
+      "rating": 84,
+      "metacritic": 81,
       "status": "打破历史低价",
-      "histLow": "¥32",
-      "histLowDate": "2026-12-08",
-      "releaseDate": "2023-01-25",
-      "currentPriceNum": 32,
-      "histLowNum": 32,
-      "steamUrl": "https://store.steampowered.com/app/1069660/"
+      "histLow": "¥34",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2024-07-23",
+      "currentPriceNum": 34,
+      "histLowNum": 34,
+      "steamUrl": "https://store.steampowered.com/app/2591280/"
     },
     {
       "appid": "787480",
@@ -716,23 +733,6 @@
       "currentPriceNum": 23,
       "histLowNum": 23,
       "steamUrl": "https://store.steampowered.com/app/8870/"
-    },
-    {
-      "appid": "1385380",
-      "name": "Across the Obelisk",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1385380/capsule_184x69.jpg",
-      "discountPct": 65,
-      "currentPrice": "¥35",
-      "rating": 80,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥35",
-      "histLowDate": "2026-12-02",
-      "releaseDate": "2022-08-16",
-      "currentPriceNum": 35,
-      "histLowNum": 35,
-      "steamUrl": "https://store.steampowered.com/app/1385380/"
     },
     {
       "appid": "756800",
@@ -1333,7 +1333,7 @@
       "appid": "1127500",
       "name": "Mini Motorways",
       "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1127500/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1127500/628e9d30fe6adf90cd7fbce2d5ec6bd6d6162e87/capsule_184x69.jpg",
       "discountPct": 30,
       "currentPrice": "¥26",
       "rating": 96,
