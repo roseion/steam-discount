@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:05:26.912Z",
+  "generatedAt": "2026-12-17T08:03:45.825Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -109,7 +109,7 @@
       "appid": "361420",
       "name": "ASTRONEER",
       "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/361420/e6322c0930655c479429223f28869058456345cc/capsule_184x69.jpg",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/361420/capsule_184x69.jpg",
       "discountPct": 90,
       "currentPrice": "¥11",
       "rating": 91,
@@ -854,21 +854,21 @@
       "steamUrl": "https://store.steampowered.com/app/1615290/"
     },
     {
-      "appid": "2753900",
-      "name": "The King is Watching",
+      "appid": "2637990",
+      "name": "Duck Detective: The Secret Salami",
       "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2753900/capsule_184x69.jpg",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2637990/capsule_184x69.jpg",
       "discountPct": 50,
-      "currentPrice": "¥25",
-      "rating": 88,
+      "currentPrice": "¥21",
+      "rating": 94,
       "metacritic": null,
       "status": "打破历史低价",
-      "histLow": "¥25",
-      "histLowDate": "2026-12-10",
-      "releaseDate": "2025-07-21",
-      "currentPriceNum": 25,
-      "histLowNum": 25,
-      "steamUrl": "https://store.steampowered.com/app/2753900/"
+      "histLow": "¥21",
+      "histLowDate": "2026-12-03",
+      "releaseDate": "2024-05-23",
+      "currentPriceNum": 21,
+      "histLowNum": 21,
+      "steamUrl": "https://store.steampowered.com/app/2637990/"
     },
     {
       "appid": "851100",
@@ -1039,6 +1039,23 @@
       "currentPriceNum": 75,
       "histLowNum": 75,
       "steamUrl": "https://store.steampowered.com/app/1190970/"
+    },
+    {
+      "appid": "2852190",
+      "name": "Monster Hunter Stories 3: Twisted Reflection",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2852190/capsule_184x69.jpg",
+      "discountPct": 45,
+      "currentPrice": "¥164",
+      "rating": 78,
+      "metacritic": 87,
+      "status": "打破历史低价",
+      "histLow": "¥164",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2026-03-12",
+      "currentPriceNum": 164,
+      "histLowNum": 164,
+      "steamUrl": "https://store.steampowered.com/app/2852190/"
     },
     {
       "appid": "3764200",
@@ -1396,23 +1413,6 @@
       "currentPriceNum": 55,
       "histLowNum": 55,
       "steamUrl": "https://store.steampowered.com/app/3020510/"
-    },
-    {
-      "appid": "1799840",
-      "name": "Queen&#39;s Domain",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1799840/capsule_184x69.jpg",
-      "discountPct": 20,
-      "currentPrice": "¥56",
-      "rating": 96,
-      "metacritic": 90,
-      "status": "打破历史低价",
-      "histLow": "¥56",
-      "histLowDate": "2026-12-07",
-      "releaseDate": "2026-10-30",
-      "currentPriceNum": 56,
-      "histLowNum": 56,
-      "steamUrl": "https://store.steampowered.com/app/1799840/"
     },
     {
       "appid": "2333000",
