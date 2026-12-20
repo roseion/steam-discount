@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:26:37.314Z",
+  "generatedAt": "2026-12-20T05:23:04.028Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -656,7 +656,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3940610/capsule_184x69.jpg",
       "discountPct": 60,
       "currentPrice": "¥140",
-      "rating": 42,
+      "rating": 41,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥140",
@@ -1251,7 +1251,7 @@
       "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_184x69.jpg",
       "discountPct": 25,
       "currentPrice": "¥57",
-      "rating": 89,
+      "rating": 90,
       "metacritic": 90,
       "status": "打破历史低价",
       "histLow": "¥57",
@@ -1536,6 +1536,23 @@
       "steamUrl": "https://store.steampowered.com/app/2399830/"
     },
     {
+      "appid": "1091500",
+      "name": "Cyberpunk 2077",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_184x69.jpg",
+      "discountPct": 70,
+      "currentPrice": "¥90",
+      "rating": 87,
+      "metacritic": 86,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-10-02",
+      "releaseDate": "2020-12-09",
+      "currentPriceNum": 90,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/1091500/"
+    },
+    {
       "appid": "594650",
       "name": "Hunt: Showdown 1896",
       "cnName": "",
@@ -1587,6 +1604,23 @@
       "steamUrl": "https://store.steampowered.com/app/3240220/"
     },
     {
+      "appid": "4001890",
+      "name": "How to Fish",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/4001890/8f65bb2b78d37a9147aa79c970a51610e6955bf1/capsule_184x69.jpg",
+      "discountPct": 38,
+      "currentPrice": "¥21",
+      "rating": 95,
+      "metacritic": null,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-10-02",
+      "releaseDate": "2026-08-20",
+      "currentPriceNum": 21,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/4001890/"
+    },
+    {
       "appid": "3241660",
       "name": "R.E.P.O.",
       "cnName": "",
@@ -1636,6 +1670,40 @@
       "currentPriceNum": 149,
       "histLowNum": null,
       "steamUrl": "https://store.steampowered.com/app/2246340/"
+    },
+    {
+      "appid": "553850",
+      "name": "HELLDIVERS™ 2",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/553850/capsule_184x69.jpg",
+      "discountPct": 25,
+      "currentPrice": "¥149",
+      "rating": 73,
+      "metacritic": null,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-10-02",
+      "releaseDate": "2024-02-08",
+      "currentPriceNum": 149,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/553850/"
+    },
+    {
+      "appid": "2868840",
+      "name": "Slay the Spire 2",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_184x69.jpg",
+      "discountPct": 20,
+      "currentPrice": "¥71",
+      "rating": 66,
+      "metacritic": null,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-11-13",
+      "releaseDate": "2026-03-05",
+      "currentPriceNum": 71,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/2868840/"
     }
   ]
 }
