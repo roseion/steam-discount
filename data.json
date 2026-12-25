@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:57:39.641Z",
+  "generatedAt": "2026-12-25T07:55:37.241Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -87,6 +87,23 @@
       "currentPriceNum": 14,
       "histLowNum": 14,
       "steamUrl": "https://store.steampowered.com/app/632470/"
+    },
+    {
+      "appid": "870780",
+      "name": "CONTROL Ultimate Edition",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥14",
+      "rating": 86,
+      "metacritic": 85,
+      "status": "打破历史低价",
+      "histLow": "¥14",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2020-08-27",
+      "currentPriceNum": 14,
+      "histLowNum": 14,
+      "steamUrl": "https://store.steampowered.com/app/870780/"
     },
     {
       "appid": "1222700",
@@ -571,7 +588,7 @@
       "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_184x69.jpg",
       "discountPct": 60,
       "currentPrice": "¥120",
-      "rating": 50,
+      "rating": 49,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥120",
@@ -588,7 +605,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3940610/capsule_184x69.jpg",
       "discountPct": 60,
       "currentPrice": "¥140",
-      "rating": 42,
+      "rating": 41,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥140",
@@ -614,6 +631,23 @@
       "currentPriceNum": 112,
       "histLowNum": 112,
       "steamUrl": "https://store.steampowered.com/app/3008130/"
+    },
+    {
+      "appid": "3097560",
+      "name": "Liar&#39;s Bar",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/3097560/de5fadeac50760c4cb15ccd0d2b14a8662f00b75/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥15",
+      "rating": 89,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥15",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2024-10-02",
+      "currentPriceNum": 15,
+      "histLowNum": 15,
+      "steamUrl": "https://store.steampowered.com/app/3097560/"
     },
     {
       "appid": "2231450",
@@ -701,23 +735,6 @@
       "steamUrl": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": "3768760",
-      "name": "007 First Light",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3768760/capsule_184x69.jpg",
-      "discountPct": 50,
-      "currentPrice": "¥149",
-      "rating": 90,
-      "metacritic": 84,
-      "status": "打破历史低价",
-      "histLow": "¥149",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2026-05-26",
-      "currentPriceNum": 149,
-      "histLowNum": 149,
-      "steamUrl": "https://store.steampowered.com/app/3768760/"
-    },
-    {
       "appid": "3405340",
       "name": "Megabonk",
       "cnName": "",
@@ -801,23 +818,6 @@
       "currentPriceNum": 65,
       "histLowNum": 65,
       "steamUrl": "https://store.steampowered.com/app/1145350/"
-    },
-    {
-      "appid": "2001120",
-      "name": "Split Fiction",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_184x69.jpg",
-      "discountPct": 40,
-      "currentPrice": "¥119",
-      "rating": 97,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥119",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2025-03-06",
-      "currentPriceNum": 119,
-      "histLowNum": 119,
-      "steamUrl": "https://store.steampowered.com/app/2001120/"
     },
     {
       "appid": "2623190",
@@ -1328,23 +1328,6 @@
       "currentPriceNum": 120,
       "histLowNum": 120,
       "steamUrl": "https://store.steampowered.com/app/1867240/"
-    },
-    {
-      "appid": "3751260",
-      "name": "The Blood of Dawnwalker",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3751260/capsule_184x69.jpg",
-      "discountPct": 20,
-      "currentPrice": "¥239",
-      "rating": 87,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥239",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2026-09-02",
-      "currentPriceNum": 239,
-      "histLowNum": 239,
-      "steamUrl": "https://store.steampowered.com/app/3751260/"
     }
   ],
   "tie": [
@@ -1568,6 +1551,23 @@
       "currentPriceNum": 134,
       "histLowNum": null,
       "steamUrl": "https://store.steampowered.com/app/814380/"
+    },
+    {
+      "appid": "2001120",
+      "name": "Split Fiction",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_184x69.jpg",
+      "discountPct": 40,
+      "currentPrice": "¥119",
+      "rating": 97,
+      "metacritic": null,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-11-24",
+      "releaseDate": "2025-03-06",
+      "currentPriceNum": 119,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/2001120/"
     },
     {
       "appid": "4001890",
