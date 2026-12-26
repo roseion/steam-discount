@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-25T07:55:37.241Z",
+  "generatedAt": "2026-12-26T11:23:37.109Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
+    {
+      "appid": "645630",
+      "name": "Car Mechanic Simulator 2018",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/645630/capsule_184x69.jpg",
+      "discountPct": 94,
+      "currentPrice": "¥5",
+      "rating": 91,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥5",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2017-07-28",
+      "currentPriceNum": 5,
+      "histLowNum": 5,
+      "steamUrl": "https://store.steampowered.com/app/645630/"
+    },
     {
       "appid": "3717330",
       "name": "Yakuza Kiwami",
@@ -699,23 +716,6 @@
       "currentPriceNum": 84,
       "histLowNum": 84,
       "steamUrl": "https://store.steampowered.com/app/3065800/"
-    },
-    {
-      "appid": "1716740",
-      "name": "Starfield",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1716740/capsule_184x69.jpg",
-      "discountPct": 50,
-      "currentPrice": "¥105",
-      "rating": 58,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥105",
-      "histLowDate": "2026-11-24",
-      "releaseDate": "2023-09-05",
-      "currentPriceNum": 105,
-      "histLowNum": 105,
-      "steamUrl": "https://store.steampowered.com/app/1716740/"
     },
     {
       "appid": "1888160",
@@ -1658,7 +1658,7 @@
       "appid": "2483190",
       "name": "Forza Horizon 6",
       "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2483190/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2483190/d0d73e4ff499d6cd6fb06f7af898414179997125/capsule_184x69.jpg",
       "discountPct": 25,
       "currentPrice": "¥224",
       "rating": 81,
