@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:23:37.109Z",
+  "generatedAt": "2026-12-27T11:14:21.909Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -53,6 +53,23 @@
       "currentPriceNum": 11,
       "histLowNum": 11,
       "steamUrl": "https://store.steampowered.com/app/361420/"
+    },
+    {
+      "appid": "1824220",
+      "name": "Chivalry 2",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1824220/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥12",
+      "rating": 79,
+      "metacritic": 82,
+      "status": "打破历史低价",
+      "histLow": "¥12",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2022-06-12",
+      "currentPriceNum": 12,
+      "histLowNum": 12,
+      "steamUrl": "https://store.steampowered.com/app/1824220/"
     },
     {
       "appid": "1149460",
@@ -359,6 +376,23 @@
       "currentPriceNum": 22,
       "histLowNum": 22,
       "steamUrl": "https://store.steampowered.com/app/1092790/"
+    },
+    {
+      "appid": "493520",
+      "name": "GTFO",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/493520/a90c1895f07c2ea0075f3295540701a17981a83a/capsule_184x69.jpg",
+      "discountPct": 75,
+      "currentPrice": "¥29",
+      "rating": 86,
+      "metacritic": 78,
+      "status": "打破历史低价",
+      "histLow": "¥29",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2021-12-09",
+      "currentPriceNum": 29,
+      "histLowNum": 29,
+      "steamUrl": "https://store.steampowered.com/app/493520/"
     },
     {
       "appid": "1172620",
@@ -820,23 +854,6 @@
       "steamUrl": "https://store.steampowered.com/app/1145350/"
     },
     {
-      "appid": "2623190",
-      "name": "The Elder Scrolls IV: Oblivion Remastered",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2623190/4efc3257aabd776d4624da40146fb021d1ef5b38/capsule_184x69.jpg",
-      "discountPct": 40,
-      "currentPrice": "¥150",
-      "rating": 75,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥150",
-      "histLowDate": "2026-11-25",
-      "releaseDate": "2025-04-22",
-      "currentPriceNum": 150,
-      "histLowNum": 150,
-      "steamUrl": "https://store.steampowered.com/app/2623190/"
-    },
-    {
       "appid": "1643320",
       "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "cnName": "",
@@ -1245,23 +1262,6 @@
       "steamUrl": "https://store.steampowered.com/app/5335510/"
     },
     {
-      "appid": "4019220",
-      "name": "Dressmaker",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4019220/capsule_184x69.jpg",
-      "discountPct": 20,
-      "currentPrice": "¥48",
-      "rating": 99,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥48",
-      "histLowDate": "2026-11-26",
-      "releaseDate": "2026-09-21",
-      "currentPriceNum": 48,
-      "histLowNum": 48,
-      "steamUrl": "https://store.steampowered.com/app/4019220/"
-    },
-    {
       "appid": "1799840",
       "name": "Queen&#39;s Domain",
       "cnName": "",
@@ -1641,7 +1641,7 @@
       "appid": "3932890",
       "name": "Escape from Tarkov",
       "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/3932890/236dcc64545c082a9f4382757390ce91c474ddbe/capsule_184x69.jpg",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/3932890/74ff35208c078a966cd38d92f3b4d4bc4a97900c/capsule_184x69.jpg",
       "discountPct": 25,
       "currentPrice": "¥150",
       "rating": 52,
