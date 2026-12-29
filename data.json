@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:24:18.208Z",
+  "generatedAt": "2026-12-29T13:54:30.851Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -412,23 +412,6 @@
       "steamUrl": "https://store.steampowered.com/app/1172620/"
     },
     {
-      "appid": "1243830",
-      "name": "Overcooked! All You Can Eat",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1243830/capsule_184x69.jpg",
-      "discountPct": 75,
-      "currentPrice": "¥43",
-      "rating": 73,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥43",
-      "histLowDate": "2026-11-28",
-      "releaseDate": "2021-03-23",
-      "currentPriceNum": 43,
-      "histLowNum": 43,
-      "steamUrl": "https://store.steampowered.com/app/1243830/"
-    },
-    {
       "appid": "2186680",
       "name": "Warhammer 40,000: Rogue Trader",
       "cnName": "",
@@ -588,7 +571,7 @@
       "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_184x69.jpg",
       "discountPct": 60,
       "currentPrice": "¥64",
-      "rating": 79,
+      "rating": 80,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥64",
@@ -656,7 +639,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3940610/capsule_184x69.jpg",
       "discountPct": 60,
       "currentPrice": "¥140",
-      "rating": 41,
+      "rating": 42,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥140",
@@ -1245,6 +1228,23 @@
       "steamUrl": "https://store.steampowered.com/app/2054970/"
     },
     {
+      "appid": "3350200",
+      "name": "Revenge on gold diggers",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3350200/capsule_184x69.jpg",
+      "discountPct": 20,
+      "currentPrice": "¥27",
+      "rating": 80,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥27",
+      "histLowDate": "2026-12-19",
+      "releaseDate": "2025-06-19",
+      "currentPriceNum": 27,
+      "histLowNum": 27,
+      "steamUrl": "https://store.steampowered.com/app/3350200/"
+    },
+    {
       "appid": "5335510",
       "name": "Moon Sweepers",
       "cnName": "",
@@ -1319,7 +1319,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1867240/capsule_184x69.jpg",
       "discountPct": 20,
       "currentPrice": "¥120",
-      "rating": 71,
+      "rating": 70,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥120",
