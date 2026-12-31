@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:54:30.851Z",
+  "generatedAt": "2026-12-31T03:16:33.072Z",
   "source": "https://www.yxdzqb.com/",
   "total": 100,
   "break_": [
@@ -19,23 +19,6 @@
       "currentPriceNum": 5,
       "histLowNum": 5,
       "steamUrl": "https://store.steampowered.com/app/645630/"
-    },
-    {
-      "appid": "3717330",
-      "name": "Yakuza Kiwami",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/3717330/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥10",
-      "rating": 83,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥10",
-      "histLowDate": "2026-12-18",
-      "releaseDate": "2025-12-11",
-      "currentPriceNum": 10,
-      "histLowNum": 10,
-      "steamUrl": "https://store.steampowered.com/app/3717330/"
     },
     {
       "appid": "361420",
@@ -87,23 +70,6 @@
       "currentPriceNum": 14,
       "histLowNum": 14,
       "steamUrl": "https://store.steampowered.com/app/1149460/"
-    },
-    {
-      "appid": "960170",
-      "name": "DJMAX RESPECT V",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/960170/f00db0558f4b4bd8965fd2e72aae3802ea46234b/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥14",
-      "rating": 89,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥14",
-      "histLowDate": "2026-12-18",
-      "releaseDate": "2020-03-11",
-      "currentPriceNum": 14,
-      "histLowNum": 14,
-      "steamUrl": "https://store.steampowered.com/app/960170/"
     },
     {
       "appid": "632470",
@@ -242,40 +208,6 @@
       "steamUrl": "https://store.steampowered.com/app/2208920/"
     },
     {
-      "appid": "1282100",
-      "name": "REMNANT II®",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥25",
-      "rating": 82,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥25",
-      "histLowDate": "2026-12-11",
-      "releaseDate": "2023-07-25",
-      "currentPriceNum": 25,
-      "histLowNum": 25,
-      "steamUrl": "https://store.steampowered.com/app/1282100/"
-    },
-    {
-      "appid": "996580",
-      "name": "Spyro™ Reignited Trilogy",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/996580/capsule_184x69.jpg",
-      "discountPct": 90,
-      "currentPrice": "¥25",
-      "rating": 92,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥25",
-      "histLowDate": "2026-12-11",
-      "releaseDate": "2019-09-03",
-      "currentPriceNum": 25,
-      "histLowNum": 25,
-      "steamUrl": "https://store.steampowered.com/app/996580/"
-    },
-    {
       "appid": "1328670",
       "name": "Mass Effect™ Legendary Edition",
       "cnName": "",
@@ -291,6 +223,23 @@
       "currentPriceNum": 25,
       "histLowNum": 25,
       "steamUrl": "https://store.steampowered.com/app/1328670/"
+    },
+    {
+      "appid": "1282100",
+      "name": "REMNANT II®",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1282100/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥25",
+      "rating": 82,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥25",
+      "histLowDate": "2026-12-11",
+      "releaseDate": "2023-07-25",
+      "currentPriceNum": 25,
+      "histLowNum": 25,
+      "steamUrl": "https://store.steampowered.com/app/1282100/"
     },
     {
       "appid": "1142710",
@@ -446,6 +395,23 @@
       "steamUrl": "https://store.steampowered.com/app/2807960/"
     },
     {
+      "appid": "2000950",
+      "name": "Call of Duty®: Modern Warfare®",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2000950/capsule_184x69.jpg",
+      "discountPct": 75,
+      "currentPrice": "¥75",
+      "rating": 79,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥75",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2023-03-08",
+      "currentPriceNum": 75,
+      "histLowNum": 75,
+      "steamUrl": "https://store.steampowered.com/app/2000950/"
+    },
+    {
       "appid": "1326470",
       "name": "Sons Of The Forest",
       "cnName": "",
@@ -512,6 +478,23 @@
       "currentPriceNum": 99,
       "histLowNum": 99,
       "steamUrl": "https://store.steampowered.com/app/1285190/"
+    },
+    {
+      "appid": "386940",
+      "name": "Ultimate Chicken Horse",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/386940/capsule_184x69.jpg",
+      "discountPct": 65,
+      "currentPrice": "¥20",
+      "rating": 95,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥20",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2016-03-04",
+      "currentPriceNum": 20,
+      "histLowNum": 20,
+      "steamUrl": "https://store.steampowered.com/app/386940/"
     },
     {
       "appid": "8870",
@@ -597,23 +580,6 @@
       "currentPriceNum": 100,
       "histLowNum": 100,
       "steamUrl": "https://store.steampowered.com/app/4080220/"
-    },
-    {
-      "appid": "2668510",
-      "name": "Red Dead Redemption",
-      "cnName": "",
-      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2668510/capsule_184x69.jpg",
-      "discountPct": 60,
-      "currentPrice": "¥100",
-      "rating": 92,
-      "metacritic": null,
-      "status": "打破历史低价",
-      "histLow": "¥100",
-      "histLowDate": "2026-12-08",
-      "releaseDate": "2024-10-29",
-      "currentPriceNum": 100,
-      "histLowNum": 100,
-      "steamUrl": "https://store.steampowered.com/app/2668510/"
     },
     {
       "appid": "4356430",
@@ -735,6 +701,40 @@
       "steamUrl": "https://store.steampowered.com/app/3065800/"
     },
     {
+      "appid": "881020",
+      "name": "Granblue Fantasy: Relink",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥99",
+      "rating": 89,
+      "metacritic": 82,
+      "status": "打破历史低价",
+      "histLow": "¥99",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2024-01-31",
+      "currentPriceNum": 99,
+      "histLowNum": 99,
+      "steamUrl": "https://store.steampowered.com/app/881020/"
+    },
+    {
+      "appid": "2958130",
+      "name": "Jurassic World Evolution 3",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2958130/capsule_184x69.jpg",
+      "discountPct": 50,
+      "currentPrice": "¥118",
+      "rating": 93,
+      "metacritic": 81,
+      "status": "打破历史低价",
+      "histLow": "¥118",
+      "histLowDate": "2026-12-04",
+      "releaseDate": "2025-10-21",
+      "currentPriceNum": 118,
+      "histLowNum": 118,
+      "steamUrl": "https://store.steampowered.com/app/2958130/"
+    },
+    {
       "appid": "1888160",
       "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
       "cnName": "",
@@ -767,6 +767,23 @@
       "currentPriceNum": 24,
       "histLowNum": 24,
       "steamUrl": "https://store.steampowered.com/app/3405340/"
+    },
+    {
+      "appid": "1657630",
+      "name": "Slime Rancher 2",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/1657630/cc3c891a26caa1adaa7d5279e65eb69f4d40dcfe/capsule_184x69.jpg",
+      "discountPct": 45,
+      "currentPrice": "¥50",
+      "rating": 94,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥50",
+      "histLowDate": "2026-12-05",
+      "releaseDate": "2025-09-23",
+      "currentPriceNum": 50,
+      "histLowNum": 50,
+      "steamUrl": "https://store.steampowered.com/app/1657630/"
     },
     {
       "appid": "3764200",
@@ -954,6 +971,23 @@
       "currentPriceNum": 177,
       "histLowNum": 177,
       "steamUrl": "https://store.steampowered.com/app/3357650/"
+    },
+    {
+      "appid": "2212330",
+      "name": "Your Only Move Is HUSTLE",
+      "cnName": "",
+      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2212330/capsule_184x69.jpg",
+      "discountPct": 30,
+      "currentPrice": "¥16",
+      "rating": 96,
+      "metacritic": null,
+      "status": "打破历史低价",
+      "histLow": "¥16",
+      "histLowDate": "2026-12-18",
+      "releaseDate": "2023-02-02",
+      "currentPriceNum": 16,
+      "histLowNum": 16,
+      "steamUrl": "https://store.steampowered.com/app/2212330/"
     },
     {
       "appid": "1943950",
@@ -1251,7 +1285,7 @@
       "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/5335510/capsule_184x69.jpg",
       "discountPct": 20,
       "currentPrice": "¥29",
-      "rating": 82,
+      "rating": 81,
       "metacritic": null,
       "status": "打破历史低价",
       "histLow": "¥29",
@@ -1332,6 +1366,23 @@
   ],
   "tie": [
     {
+      "appid": "1222140",
+      "name": "Detroit: Become Human",
+      "cnName": "",
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222140/capsule_184x69.jpg",
+      "discountPct": 90,
+      "currentPrice": "¥14",
+      "rating": 96,
+      "metacritic": 80,
+      "status": "持平历史低价",
+      "histLow": null,
+      "histLowDate": "2026-10-02",
+      "releaseDate": "2020-06-18",
+      "currentPriceNum": 14,
+      "histLowNum": null,
+      "steamUrl": "https://store.steampowered.com/app/1222140/"
+    },
+    {
       "appid": "990080",
       "name": "Hogwarts Legacy",
       "cnName": "",
@@ -1381,40 +1432,6 @@
       "currentPriceNum": 25,
       "histLowNum": null,
       "steamUrl": "https://store.steampowered.com/app/728880/"
-    },
-    {
-      "appid": "2050650",
-      "name": "Resident Evil 4",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2050650/capsule_184x69.jpg",
-      "discountPct": 75,
-      "currentPrice": "¥50",
-      "rating": 97,
-      "metacritic": 91,
-      "status": "持平历史低价",
-      "histLow": null,
-      "histLowDate": "2026-10-02",
-      "releaseDate": "2023-03-23",
-      "currentPriceNum": 50,
-      "histLowNum": null,
-      "steamUrl": "https://store.steampowered.com/app/2050650/"
-    },
-    {
-      "appid": "2399830",
-      "name": "ARK: Survival Ascended",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/2399830/dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_184x69.jpg",
-      "discountPct": 75,
-      "currentPrice": "¥62",
-      "rating": 60,
-      "metacritic": null,
-      "status": "持平历史低价",
-      "histLow": null,
-      "histLowDate": "2026-10-02",
-      "releaseDate": "2023-10-25",
-      "currentPriceNum": 62,
-      "histLowNum": null,
-      "steamUrl": "https://store.steampowered.com/app/2399830/"
     },
     {
       "appid": "1174180",
@@ -1534,23 +1551,6 @@
       "currentPriceNum": 75,
       "histLowNum": null,
       "steamUrl": "https://store.steampowered.com/app/3240220/"
-    },
-    {
-      "appid": "814380",
-      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "cnName": "",
-      "image": "https://shared.cdn.steamchina.queniuam.com/store_item_assets/steam/apps/814380/capsule_184x69.jpg",
-      "discountPct": 50,
-      "currentPrice": "¥134",
-      "rating": 95,
-      "metacritic": 88,
-      "status": "持平历史低价",
-      "histLow": null,
-      "histLowDate": "2021-06-25",
-      "releaseDate": "2019-03-21",
-      "currentPriceNum": 134,
-      "histLowNum": null,
-      "steamUrl": "https://store.steampowered.com/app/814380/"
     },
     {
       "appid": "2001120",
